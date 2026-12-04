@@ -3,7 +3,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: '3D Print Library - Drive Explorer',
-  description: 'Explore e baixe modelos 3D do acervo INEMA',
+  description: 'Explore e baixe modelos 3D do acervo ARCKHÉ AI',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
